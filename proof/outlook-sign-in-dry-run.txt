@@ -1,0 +1,18 @@
+
+Outlook and app sign-in
+Windows user: root
+Work email to use: tunde.bakare@example.com
+Enter your password and MFA code yourself. This script does not collect them.
+
+Checklist:
+1. Open Outlook and sign in.
+2. Wait for mail to load, then send and receive a test email.
+3. Check shared mailboxes, calendar, signature and default From address.
+4. Sign in to Google Drive for Desktop if required.
+5. Sign in to Chrome only if browser sync is approved.
+6. Confirm Teams is signed in with the correct work account.
+
+DryRun complete. No apps were opened and no sign-in was attempted.
+Outlook executable found: False
+Chrome executable found: False
+Google Drive executable found: False

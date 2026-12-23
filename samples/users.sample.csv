@@ -1,0 +1,5 @@
+FirstName,LastName,Username,Department,Title,ComputerName,Location,StartDate,ExpiryDate,Groups,AppProfile,WorkEmail
+Adaeze,Okafor,,Finance,Finance Analyst,WS-LAGOS-01,Lagos HQ,2026-01-05,,,Finance,adaeze.okafor@example.com
+Tunde,Bakare,,IT,Systems Support Engineer,WS-LAGOS-01,Lagos HQ,2026-01-05,,Printer Users,IT,tunde.bakare@example.com
+Mariam,Bello,m.bello,Operations,Operations Manager,WS-LAGOS-01,Lagos HQ,2025-11-03,,,Standard,mariam.bello@example.com
+Chiamaka,Nwosu,,Customer Support,Support Specialist,WS-LAGOS-01,Remote,2026-01-12,2026-12-31,Printer Users,Support,chiamaka.nwosu@example.com

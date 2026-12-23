@@ -1,0 +1,4 @@
+FirstName,LastName,Username,Department,Title,ComputerName,Location,StartDate,ExpiryDate,Groups,AppProfile,WorkEmail
+Bad,Group,b.group,IT,Support Engineer,WS-LAGOS-01,Lagos HQ,2026-01-05,,Administrators,UnknownProfile,not-an-email
+Duplicate,One,d.user,Finance,Analyst,WS-LAGOS-01,Lagos HQ,05-01-2026,,,Finance,duplicate.one@example.com
+Duplicate,Two,d.user,Finance,Analyst,WS-OTHER-01,Lagos HQ,2026-01-05,2025-12-31,,Finance,duplicate.two@example.com

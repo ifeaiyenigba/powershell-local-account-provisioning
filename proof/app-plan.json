@@ -1,0 +1,193 @@
+[
+  {
+    "AppKey": "AdobeReader",
+    "DisplayName": "Adobe Acrobat Reader",
+    "WingetId": "Adobe.Acrobat.Reader.64-bit",
+    "Scope": "Machine",
+    "Required": false,
+    "Profiles": [
+      "Finance",
+      "IT",
+      "Standard",
+      "Support"
+    ],
+    "VerifyPaths": [
+      "%ProgramFiles%\\Adobe\\Acrobat DC\\Acrobat\\Acrobat.exe"
+    ],
+    "Action": "InstallApp",
+    "Reason": "App is required by the selected profile and was not found in installed state.",
+    "Errors": [],
+    "Warnings": []
+  },
+  {
+    "AppKey": "Chrome",
+    "DisplayName": "Google Chrome",
+    "WingetId": "Google.Chrome",
+    "Scope": "Machine",
+    "Required": true,
+    "Profiles": [
+      "Finance",
+      "IT",
+      "Standard",
+      "Support"
+    ],
+    "VerifyPaths": [
+      "%ProgramFiles%\\Google\\Chrome\\Application\\chrome.exe",
+      "%ProgramFiles(x86)%\\Google\\Chrome\\Application\\chrome.exe"
+    ],
+    "Action": "SkipInstalled",
+    "Reason": "App is already installed.",
+    "Errors": [],
+    "Warnings": []
+  },
+  {
+    "AppKey": "GoogleDrive",
+    "DisplayName": "Google Drive for Desktop",
+    "WingetId": "Google.GoogleDrive",
+    "Scope": "Machine",
+    "Required": true,
+    "Profiles": [
+      "Finance",
+      "IT",
+      "Standard",
+      "Support"
+    ],
+    "VerifyPaths": [
+      "%ProgramFiles%\\Google\\Drive File Stream\\GoogleDriveFS.exe"
+    ],
+    "Action": "InstallApp",
+    "Reason": "App is required by the selected profile and was not found in installed state.",
+    "Errors": [],
+    "Warnings": []
+  },
+  {
+    "AppKey": "Microsoft365Apps",
+    "DisplayName": "Microsoft 365 Apps including Outlook",
+    "WingetId": "Microsoft.Office",
+    "Scope": "Machine",
+    "Required": true,
+    "Profiles": [
+      "Finance",
+      "IT",
+      "Standard",
+      "Support"
+    ],
+    "VerifyPaths": [
+      "%ProgramFiles%\\Microsoft Office\\root\\Office16\\OUTLOOK.EXE",
+      "%ProgramFiles(x86)%\\Microsoft Office\\root\\Office16\\OUTLOOK.EXE"
+    ],
+    "Action": "InstallApp",
+    "Reason": "App is required by the selected profile and was not found in installed state.",
+    "Errors": [],
+    "Warnings": []
+  },
+  {
+    "AppKey": "NotepadPlusPlus",
+    "DisplayName": "Notepad++",
+    "WingetId": "Notepad++.Notepad++",
+    "Scope": "Machine",
+    "Required": false,
+    "Profiles": [
+      "IT"
+    ],
+    "VerifyPaths": [
+      "%ProgramFiles%\\Notepad++\\notepad++.exe"
+    ],
+    "Action": "InstallApp",
+    "Reason": "App is required by the selected profile and was not found in installed state.",
+    "Errors": [],
+    "Warnings": []
+  },
+  {
+    "AppKey": "SevenZip",
+    "DisplayName": "7-Zip",
+    "WingetId": "7zip.7zip",
+    "Scope": "Machine",
+    "Required": false,
+    "Profiles": [
+      "Finance",
+      "IT",
+      "Standard",
+      "Support"
+    ],
+    "VerifyPaths": [
+      "%ProgramFiles%\\7-Zip\\7z.exe"
+    ],
+    "Action": "SkipInstalled",
+    "Reason": "App is already installed.",
+    "Errors": [],
+    "Warnings": []
+  },
+  {
+    "AppKey": "Teams",
+    "DisplayName": "Microsoft Teams",
+    "WingetId": "Microsoft.Teams",
+    "Scope": "Machine",
+    "Required": false,
+    "Profiles": [
+      "Finance",
+      "IT",
+      "Standard",
+      "Support"
+    ],
+    "VerifyPaths": [],
+    "Action": "InstallApp",
+    "Reason": "App is required by the selected profile and was not found in installed state.",
+    "Errors": [],
+    "Warnings": []
+  },
+  {
+    "AppKey": "VLC",
+    "DisplayName": "VLC media player",
+    "WingetId": "VideoLAN.VLC",
+    "Scope": "Machine",
+    "Required": false,
+    "Profiles": [
+      "IT",
+      "Standard",
+      "Support"
+    ],
+    "VerifyPaths": [
+      "%ProgramFiles%\\VideoLAN\\VLC\\vlc.exe"
+    ],
+    "Action": "InstallApp",
+    "Reason": "App is required by the selected profile and was not found in installed state.",
+    "Errors": [],
+    "Warnings": []
+  },
+  {
+    "AppKey": "VSCode",
+    "DisplayName": "Visual Studio Code",
+    "WingetId": "Microsoft.VisualStudioCode",
+    "Scope": "Machine",
+    "Required": false,
+    "Profiles": [
+      "IT"
+    ],
+    "VerifyPaths": [
+      "%ProgramFiles%\\Microsoft VS Code\\Code.exe"
+    ],
+    "Action": "InstallApp",
+    "Reason": "App is required by the selected profile and was not found in installed state.",
+    "Errors": [],
+    "Warnings": []
+  },
+  {
+    "AppKey": "Zoom",
+    "DisplayName": "Zoom Workplace",
+    "WingetId": "Zoom.Zoom",
+    "Scope": "Machine",
+    "Required": false,
+    "Profiles": [
+      "Finance",
+      "IT",
+      "Standard",
+      "Support"
+    ],
+    "VerifyPaths": [],
+    "Action": "InstallApp",
+    "Reason": "App is required by the selected profile and was not found in installed state.",
+    "Errors": [],
+    "Warnings": []
+  }
+]

@@ -1,0 +1,15 @@
+[PASS] Generates a safe local username
+[PASS] Plans create, reconcile and no-change local accounts from mock state
+[PASS] Plans missing local role groups for creation
+[PASS] Blocks Administrators, duplicates, wrong computer and bad dates
+[PASS] Rejects password columns in CSV
+[PASS] Rejects legacy domain columns in CSV
+[PASS] Exports a readable local plan CSV and JSON
+[PASS] Builds local rollback actions in reverse journal order
+[PASS] Generated username collisions receive a numeric suffix
+[PASS] Plans app downloads by profile and skips installed apps
+[PASS] Rejects unknown apps in an app profile
+[PASS] Plans manual Outlook sign-in without collecting credentials
+[PASS] Exports app plan and Outlook checklist
+
+Tests complete: 13 passed, 0 failed.

@@ -1,0 +1,54 @@
+
+PowerShell Local Account Provisioning - DryRun
+Run ID: 20261222175642-03def623
+
+Username FullName       Department       ComputerName Action           GroupsToAdd
+-------- --------       ----------       ------------ ------           -----------
+a.okafor Adaeze Okafor  Finance          WS-LAGOS-01  AddMissingGroups Finance
+t.bakare Tunde Bakare   IT               WS-LAGOS-01  CreateLocalUser  Users, Staff, IT Support, Remote Desktop Users, Printer Users
+m.bello  Mariam Bello   Operations       WS-LAGOS-01  NoChange         
+c.nwosu  Chiamaka Nwosu Customer Support WS-LAGOS-01  CreateLocalUser  Users, Staff, Customer Support, Printer Users
+
+
+
+Action           Count
+------           -----
+AddMissingGroups     1
+CreateLocalUser      2
+NoChange             1
+
+
+Local groups to create: IT Support, Printer Users, Customer Support
+
+Application plan
+
+DisplayName                          WingetId                    Scope   Profiles                       Action
+-----------                          --------                    -----   --------                       ------
+Adobe Acrobat Reader                 Adobe.Acrobat.Reader.64-bit Machine Finance, IT, Standard, Support InstallApp
+Google Chrome                        Google.Chrome               Machine Finance, IT, Standard, Support SkipInstalled
+Google Drive for Desktop             Google.GoogleDrive          Machine Finance, IT, Standard, Support InstallApp
+Microsoft 365 Apps including Outlook Microsoft.Office            Machine Finance, IT, Standard, Support InstallApp
+Notepad++                            Notepad++.Notepad++         Machine IT                             InstallApp
+7-Zip                                7zip.7zip                   Machine Finance, IT, Standard, Support SkipInstalled
+Microsoft Teams                      Microsoft.Teams             Machine Finance, IT, Standard, Support InstallApp
+VLC media player                     VideoLAN.VLC                Machine IT, Standard, Support          InstallApp
+Visual Studio Code                   Microsoft.VisualStudioCode  Machine IT                             InstallApp
+Zoom Workplace                       Zoom.Zoom                   Machine Finance, IT, Standard, Support InstallApp
+
+
+Outlook sign-in plan
+
+Username WorkEmail                  AppProfile Action
+-------- ---------                  ---------- ------
+a.okafor adaeze.okafor@example.com  Finance    ManualSignInRequired
+t.bakare tunde.bakare@example.com   IT         ManualSignInRequired
+m.bello  mariam.bello@example.com   Standard   AlreadyConfigured
+c.nwosu  chiamaka.nwosu@example.com Support    ManualSignInRequired
+
+
+Outlook checklist: proof/outlook-sign-in-checklist.md
+Plan CSV: proof/dry-run-plan.csv
+App plan CSV: proof/app-plan.csv
+Plan JSON: proof/dry-run-plan.json
+Log: proof/dry-run.log.jsonl
+DryRun complete. No local account or app changes were made.

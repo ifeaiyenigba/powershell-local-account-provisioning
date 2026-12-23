@@ -1,0 +1,31 @@
+WARNING: Row 2 b.group: Group 'Administrators' is not in AllowedGroups.
+WARNING: Row 2 b.group: The local Administrators group is blocked. Set AllowAdministratorGroup to true in config only with explicit approval.
+WARNING: Row 2 b.group: AppProfile 'UnknownProfile' is not defined in config.
+WARNING: Row 2 b.group: WorkEmail 'not-an-email' is not a valid email address.
+WARNING: Row 3 d.user: StartDate '05-01-2026' must use yyyy-MM-dd.
+WARNING: Row 4 d.user: Duplicate Username in CSV: d.user
+WARNING: Row 4 d.user: ComputerName 'WS-OTHER-01' does not match target computer 'WS-LAGOS-01'. Run this batch on the correct PC or split the CSV by computer.
+WARNING: Row 4 d.user: ExpiryDate must not be earlier than StartDate.
+
+PowerShell Local Account Provisioning - DryRun
+Run ID: 20261222175653-bd386de9
+
+Username FullName      Department ComputerName Action  GroupsToAdd
+-------- --------      ---------- ------------ ------  -----------
+b.group  Bad Group     IT         WS-LAGOS-01  Invalid Users, Staff, IT Support, Remote Desktop Users, Administrators
+d.user   Duplicate One Finance    WS-LAGOS-01  Invalid Users, Staff, Finance
+d.user   Duplicate Two Finance    WS-OTHER-01  Invalid Users, Staff, Finance
+
+
+
+Action  Count
+------  -----
+Invalid     3
+
+
+Local groups to create: IT Support
+Plan CSV: proof/invalid-plan.csv
+App plan CSV: proof/invalid-app-plan.csv
+Plan JSON: proof/invalid-plan.json
+Log: proof/invalid.log.jsonl
+DryRun complete. No local account or app changes were made.

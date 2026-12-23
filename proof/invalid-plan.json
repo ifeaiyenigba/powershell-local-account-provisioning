@@ -1,0 +1,112 @@
+[
+  {
+    "RowNumber": 2,
+    "Username": "b.group",
+    "FullName": "Bad Group",
+    "FirstName": "Bad",
+    "LastName": "Group",
+    "Department": "IT",
+    "Title": "Support Engineer",
+    "ComputerName": "WS-LAGOS-01",
+    "Location": "Lagos HQ",
+    "StartDate": "2026-01-05",
+    "ExpiryDate": "",
+    "Description": "IT | Support Engineer | Lagos HQ",
+    "AppProfile": "UnknownProfile",
+    "WorkEmail": "not-an-email",
+    "PlannedGroups": [
+      "Users",
+      "Staff",
+      "IT Support",
+      "Remote Desktop Users",
+      "Administrators"
+    ],
+    "GroupsToCreate": [
+      "IT Support"
+    ],
+    "GroupsToAdd": [
+      "Users",
+      "Staff",
+      "IT Support",
+      "Remote Desktop Users",
+      "Administrators"
+    ],
+    "Action": "Invalid",
+    "Reason": "Validation failed. No change will be made for this row.",
+    "Errors": [
+      "Group 'Administrators' is not in AllowedGroups.",
+      "The local Administrators group is blocked. Set AllowAdministratorGroup to true in config only with explicit approval.",
+      "AppProfile 'UnknownProfile' is not defined in config.",
+      "WorkEmail 'not-an-email' is not a valid email address."
+    ],
+    "Warnings": []
+  },
+  {
+    "RowNumber": 3,
+    "Username": "d.user",
+    "FullName": "Duplicate One",
+    "FirstName": "Duplicate",
+    "LastName": "One",
+    "Department": "Finance",
+    "Title": "Analyst",
+    "ComputerName": "WS-LAGOS-01",
+    "Location": "Lagos HQ",
+    "StartDate": "05-01-2026",
+    "ExpiryDate": "",
+    "Description": "Finance | Analyst | Lagos HQ",
+    "AppProfile": "Finance",
+    "WorkEmail": "duplicate.one@example.com",
+    "PlannedGroups": [
+      "Users",
+      "Staff",
+      "Finance"
+    ],
+    "GroupsToCreate": [],
+    "GroupsToAdd": [
+      "Users",
+      "Staff",
+      "Finance"
+    ],
+    "Action": "Invalid",
+    "Reason": "Validation failed. No change will be made for this row.",
+    "Errors": [
+      "StartDate '05-01-2026' must use yyyy-MM-dd."
+    ],
+    "Warnings": []
+  },
+  {
+    "RowNumber": 4,
+    "Username": "d.user",
+    "FullName": "Duplicate Two",
+    "FirstName": "Duplicate",
+    "LastName": "Two",
+    "Department": "Finance",
+    "Title": "Analyst",
+    "ComputerName": "WS-OTHER-01",
+    "Location": "Lagos HQ",
+    "StartDate": "2026-01-05",
+    "ExpiryDate": "2025-12-31",
+    "Description": "Finance | Analyst | Lagos HQ",
+    "AppProfile": "Finance",
+    "WorkEmail": "duplicate.two@example.com",
+    "PlannedGroups": [
+      "Users",
+      "Staff",
+      "Finance"
+    ],
+    "GroupsToCreate": [],
+    "GroupsToAdd": [
+      "Users",
+      "Staff",
+      "Finance"
+    ],
+    "Action": "Invalid",
+    "Reason": "Validation failed. No change will be made for this row.",
+    "Errors": [
+      "Duplicate Username in CSV: d.user",
+      "ComputerName 'WS-OTHER-01' does not match target computer 'WS-LAGOS-01'. Run this batch on the correct PC or split the CSV by computer.",
+      "ExpiryDate must not be earlier than StartDate."
+    ],
+    "Warnings": []
+  }
+]

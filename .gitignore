@@ -1,0 +1,4 @@
+output/
+*.log.jsonl
+!proof/dry-run.log.jsonl
+!proof/invalid.log.jsonl

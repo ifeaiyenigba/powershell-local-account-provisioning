@@ -1,0 +1,132 @@
+[
+  {
+    "RowNumber": 2,
+    "Username": "a.okafor",
+    "FullName": "Adaeze Okafor",
+    "FirstName": "Adaeze",
+    "LastName": "Okafor",
+    "Department": "Finance",
+    "Title": "Finance Analyst",
+    "ComputerName": "WS-LAGOS-01",
+    "Location": "Lagos HQ",
+    "StartDate": "2026-01-05",
+    "ExpiryDate": "",
+    "Description": "Finance | Finance Analyst | Lagos HQ",
+    "AppProfile": "Finance",
+    "WorkEmail": "adaeze.okafor@example.com",
+    "PlannedGroups": [
+      "Users",
+      "Staff",
+      "Finance"
+    ],
+    "GroupsToCreate": [],
+    "GroupsToAdd": [
+      "Finance"
+    ],
+    "Action": "AddMissingGroups",
+    "Reason": "Local user already exists. Only missing local group memberships will be added.",
+    "Errors": [],
+    "Warnings": []
+  },
+  {
+    "RowNumber": 3,
+    "Username": "t.bakare",
+    "FullName": "Tunde Bakare",
+    "FirstName": "Tunde",
+    "LastName": "Bakare",
+    "Department": "IT",
+    "Title": "Systems Support Engineer",
+    "ComputerName": "WS-LAGOS-01",
+    "Location": "Lagos HQ",
+    "StartDate": "2026-01-05",
+    "ExpiryDate": "",
+    "Description": "IT | Systems Support Engineer | Lagos HQ",
+    "AppProfile": "IT",
+    "WorkEmail": "tunde.bakare@example.com",
+    "PlannedGroups": [
+      "Users",
+      "Staff",
+      "IT Support",
+      "Remote Desktop Users",
+      "Printer Users"
+    ],
+    "GroupsToCreate": [
+      "IT Support",
+      "Printer Users"
+    ],
+    "GroupsToAdd": [
+      "Users",
+      "Staff",
+      "IT Support",
+      "Remote Desktop Users",
+      "Printer Users"
+    ],
+    "Action": "CreateLocalUser",
+    "Reason": "Local user does not exist in the checked state.",
+    "Errors": [],
+    "Warnings": []
+  },
+  {
+    "RowNumber": 4,
+    "Username": "m.bello",
+    "FullName": "Mariam Bello",
+    "FirstName": "Mariam",
+    "LastName": "Bello",
+    "Department": "Operations",
+    "Title": "Operations Manager",
+    "ComputerName": "WS-LAGOS-01",
+    "Location": "Lagos HQ",
+    "StartDate": "2025-11-03",
+    "ExpiryDate": "",
+    "Description": "Operations | Operations Manager | Lagos HQ",
+    "AppProfile": "Standard",
+    "WorkEmail": "mariam.bello@example.com",
+    "PlannedGroups": [
+      "Users",
+      "Staff",
+      "Operations"
+    ],
+    "GroupsToCreate": [],
+    "GroupsToAdd": [],
+    "Action": "NoChange",
+    "Reason": "Local user already exists with all planned group memberships.",
+    "Errors": [],
+    "Warnings": []
+  },
+  {
+    "RowNumber": 5,
+    "Username": "c.nwosu",
+    "FullName": "Chiamaka Nwosu",
+    "FirstName": "Chiamaka",
+    "LastName": "Nwosu",
+    "Department": "Customer Support",
+    "Title": "Support Specialist",
+    "ComputerName": "WS-LAGOS-01",
+    "Location": "Remote",
+    "StartDate": "2026-01-12",
+    "ExpiryDate": "2026-12-31",
+    "Description": "Customer Support | Support Specialist | Remote",
+    "AppProfile": "Support",
+    "WorkEmail": "chiamaka.nwosu@example.com",
+    "PlannedGroups": [
+      "Users",
+      "Staff",
+      "Customer Support",
+      "Printer Users"
+    ],
+    "GroupsToCreate": [
+      "Customer Support",
+      "Printer Users"
+    ],
+    "GroupsToAdd": [
+      "Users",
+      "Staff",
+      "Customer Support",
+      "Printer Users"
+    ],
+    "Action": "CreateLocalUser",
+    "Reason": "Local user does not exist in the checked state.",
+    "Errors": [],
+    "Warnings": []
+  }
+]

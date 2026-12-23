@@ -1,0 +1,17 @@
+
+Local provisioning rollback - DryRun
+Journal: samples/rollback-journal.sample.jsonl
+
+Action                    Username GroupName  WingetId           ComputerName SourceRunId
+------                    -------- ---------  --------           ------------ -----------
+RemoveInstalledApp                            Microsoft.Office   WS-LAGOS-01  sample-run-001
+RemoveInstalledApp                            Google.GoogleDrive WS-LAGOS-01  sample-run-001
+RemoveGroupMembership     a.okafor Finance                       WS-LAGOS-01  sample-run-001
+RemoveGroupMembership     t.bakare IT Support                    WS-LAGOS-01  sample-run-001
+RemoveGroupMembership     t.bakare Users                         WS-LAGOS-01  sample-run-001
+DisableCreatedUser        t.bakare                               WS-LAGOS-01  sample-run-001
+RemoveCreatedGroupIfEmpty          IT Support                    WS-LAGOS-01  sample-run-001
+
+
+DryRun complete. No local account changes were made.
+Default Apply rollback disables created users. It does not delete users, groups or installed apps.

@@ -1,0 +1,1 @@
+{"TimestampUtc":"2026-12-22T17:56:43.0624630Z","RunId":"20261222175642-03def623","Level":"Information","Message":"Local account provisioning plan created.","Data":{"PlanCsvPath":"proof/dry-run-plan.csv","AppCount":10,"CsvPath":"samples/users.sample.csv","Mode":"DryRun","OutlookSignInCount":4,"RowCount":4,"ConfigPath":"config/provisioning.example.json"}}

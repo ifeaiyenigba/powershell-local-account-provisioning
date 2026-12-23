@@ -1,0 +1,1 @@
+{"ExistingGroups":["Administrators","Users","Remote Desktop Users","Staff","Finance","Operations"],"ExistingUsers":[{"Enabled":true,"Groups":["Users","Staff"],"OutlookProfileConfigured":false,"Username":"a.okafor"},{"Enabled":true,"Groups":["Users","Staff","Operations"],"OutlookProfileConfigured":true,"Username":"m.bello"}],"InstalledApps":["Google.Chrome","7zip.7zip"]}
